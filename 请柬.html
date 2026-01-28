@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>乔迁之喜 · 邀请您</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffe6e6 url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23ffe6e6"/><path d="M0 0L100 100M100 0L0 100" stroke="%23ffcccc" stroke-width="1"/></svg>');
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      color: #333;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      position: relative;
+    }
+    .header {
+      background: linear-gradient(to right, #c00, #f66);
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 28px;
+      letter-spacing: 6px;
+      position: relative;
+    }
+    .header::after {
+      content: "🎉";
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .content {
+      padding: 30px;
+      text-align: center;
+    }
+    .title {
+      font-size: 24px;
+      color: #c00;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+    .info {
+      font-size: 18px;
+      margin: 15px 0;
+      line-height: 1.8;
+    }
+    .highlight {
+      color: #c00;
+      font-weight: bold;
+    }
+    .footer {
+      padding: 20px;
+      text-align: center;
+      color: #777;
+      font-size: 16px;
+    }
+    .map-link {
+      display: inline-block;
+      margin-top: 15px;
+      color: #c00;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .map-link:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 500px) {
+      .header { font-size: 22px; padding: 20px 15px; }
+      .content { padding: 20px 15px; }
+      .info { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="header">
+      乔迁之喜
+    </div>
+    <div class="content">
+      <div class="title">诚邀您莅临新居落成喜宴</div>
+
+      <div class="info">
+        尊敬的亲朋好友：<br>
+        良辰吉日，新居落成。<br>
+        谨定于 <span class="highlight">2026年2月25日（农历大年初九）18:00</span><br>
+        在 <span class="highlight">阳江市江城区中洲津朗村委会<br>朗尾大沙路东十一巷8号</span><br>
+        举办乔迁喜宴。
+      </div>
+
+      <div class="info">
+        诚邀您携眷光临，共庆新居落成，不胜欣喜！
+      </div>
+
+      <div class="info">
+        设宴处：同上<br>
+        冯程浩 敬邀
+      </div>
+
+      <!-- 可选：添加地图链接 -->
+      <a href="https://j.map.baidu.com/6e/ABC123" target="_blank" class="map-link">
+        📍点击查看地图导航
+      </a>
+    </div>
+    <div class="footer">
+      扫码保存邀请函 · 期待您的到来
+    </div>
+  </div>
+
+</body>
+</html>
